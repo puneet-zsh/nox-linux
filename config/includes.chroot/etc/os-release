@@ -1,0 +1,11 @@
+NAME="Nox Linux"
+PRETTY_NAME="Nox Linux 0.1.0 (Nyx)"
+ID=nox
+ID_LIKE=debian
+VERSION="0.1.0 (Nyx)"
+VERSION_ID="0.1.0"
+VERSION_CODENAME=nyx
+
+# HOME_URL=
+# SUPPORT_URL=
+# BUG_REPORT_URL=
