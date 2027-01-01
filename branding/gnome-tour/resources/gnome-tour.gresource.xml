@@ -1,0 +1,24 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/org/gnome/Tour">
+    <file>blank.svg</file>
+    <file>hand-fg.svg</file>
+    <file>leftright-bg.svg</file>
+    <file>overview.svg</file>
+    <file>ready-to-go.svg</file>
+    <file>search.svg</file>
+    <file>style.css</file>
+    <file>updown-bg.svg</file>
+    <file>welcome.svg</file>
+    <file>workspaces.svg</file>
+    <file>ui/image-page.ui</file>
+    <file>ui/paginator.ui</file>
+    <file>ui/window.ui</file>
+    <file>icons/scalable/actions/next-large-symbolic.svg</file>
+    <file>icons/scalable/actions/next-large-symbolic-rtl.svg</file>
+    <file>icons/scalable/actions/prev-large-symbolic.svg</file>
+    <file>icons/scalable/actions/prev-large-symbolic-rtl.svg</file>
+  </gresource>
+</gresources>
+
