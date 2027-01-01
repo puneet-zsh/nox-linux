@@ -1,10 +1,23 @@
+# NAME="Nox Linux"
+# PRETTY_NAME="Nox Linux 0.1.0 (Nyx)"
+# ID=nox
+# ID_LIKE=debian
+# VERSION="0.1.0 (Nyx)"
+# VERSION_ID="0.1.0"
+# VERSION_CODENAME=nyx
+
+# # HOME_URL=
+# # SUPPORT_URL=
+# # BUG_REPORT_URL=
+
+# -------------------- v-Astra --------------------
 NAME="Nox Linux"
-PRETTY_NAME="Nox Linux 0.1.0 (Nyx)"
+PRETTY_NAME="Nox Linux 1.0.0 (Astra) by Puneet Jha"
 ID=nox
 ID_LIKE=debian
-VERSION="0.1.0 (Nyx)"
-VERSION_ID="0.1.0"
-VERSION_CODENAME=nyx
+VERSION="1.0.0 (Astra)"
+VERSION_ID="1.0.0"
+VERSION_CODENAME=astra
 
 # HOME_URL=
 # SUPPORT_URL=

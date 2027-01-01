@@ -1,0 +1,9 @@
+#!/bin/sh
+set -e
+
+echo "Updating Nox Linux GNOME settings..."
+
+dconf update
+
+echo "Nox Linux GNOME settings updated."
+

@@ -1,0 +1,7 @@
+[org/gnome/desktop/wm/preferences]
+button-layout=':minimize,maximize,close'
+
+
+[org/gnome/desktop/background]
+picture-uri='file:///usr/share/backgrounds/nox/nox-desktop-9.jpeg'
+picture-uri-dark='file:///usr/share/backgrounds/nox/nox-desktop-9.jpeg'

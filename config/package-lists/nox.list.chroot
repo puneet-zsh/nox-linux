@@ -28,9 +28,16 @@ iputils-ping
 neovim
 wget
 curl
+make
 
 # Packages that Puneet wants
 btop
 cmatrix
 cava
 # gnome-sushi
+
+# ----- v-Astra -----
+
+# GNOME Desktop Environment
+gnome-core
+dconf-cli

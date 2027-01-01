@@ -1,0 +1,10 @@
+       WELCOME TO NOX
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Welcome to Nox Linux!
+
+Version     : 1.0.0 (Astra)
+System      : Nox Linux
+Maintainer  : Puneet Jha
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
