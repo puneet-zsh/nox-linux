@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=Nox Astra
+Description=Nox Linux 1.0.0 Astra boot splash theme
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/nox-astra
+ScriptFile=/usr/share/plymouth/themes/nox-astra/nox-astra.script
